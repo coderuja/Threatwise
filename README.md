@@ -47,4 +47,4 @@ This repository was created for PromptWars 2026 on 6 December 2026. `PROMPTS.md`
 
 ## Inspiration and attribution
 
-THREATWISE is a new PromptWars implementation informed by the author's earlier ScamLens prototype. It has separate source control, code structure, product identity, and documentation.
+THREATWISE is a new PromptWars implementation informed by the my earlier ScamLens prototype. 
